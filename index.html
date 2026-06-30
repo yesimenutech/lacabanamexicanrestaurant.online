@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cabaña Mexican Restaurant #1 – Authentic Mexican Food</title>
+    
+    <!-- SEO & Meta Tags -->
+    <meta name="description" content="Welcome to La Cabaña Mexican Restaurant #1. Experience vibrant, authentic Mexican cuisine prepared with fresh ingredients. Order online, view our menu, and visit us in Hornell, NY.">
+    <meta name="keywords" content="Mexican Restaurant, Authentic Mexican Food, La Cabaña Mexican Restaurant #1, Mexican food Hornell NY, tacos, burritos, fridascaliforniagrill.online">
+    <link rel="canonical" href="https://fridascaliforniagrill.online">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="La Cabaña Mexican Restaurant #1 – Authentic Mexican Food">
+    <meta property="og:description" content="Experience vibrant, authentic Mexican cuisine prepared with fresh ingredients.">
+    <meta property="og:url" content="https://fridascaliforniagrill.online">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844177/Dise%C3%B1o_sin_t%C3%ADtulo_1_limo5u.png">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="La Cabaña Mexican Restaurant #1">
+    <meta name="twitter:description" content="Experience vibrant, authentic Mexican cuisine.">
+    <meta name="twitter:image" content="https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844177/Dise%C3%B1o_sin_t%C3%ADtulo_1_limo5u.png">
+
+    <link rel="icon" id="favicon" type="image/png" href="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_250/v1782844177/Dise%C3%B1o_sin_t%C3%ADtulo_1_limo5u.png">
+    
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Modern CSS Variables - "La Cabaña" Rustic Mexican Theme */
+        :root {
+            /* Colors */
+            --color-primary: #B73225; /* Rustic Chili Red */
+            --color-primary-hover: #8F251A;
+            --color-secondary: #D96C06; /* Warm Marigold / Cempasúchil */
+            --color-accent: #2D6A4F; /* Dark Agave Green */
+            
+            /* Wood & Earth Tones */
+            --color-wood-dark: #3A2318; /* Dark Walnut Wood */
+            --color-wood-medium: #5C3A21; /* Mahogany */
+            --color-wood-light: #8B5A33; /* Oak */
+            
+            /* Backgrounds */
+            --color-bg-adobe: #F4EFE6; /* Warm Stucco / Adobe */
+            --color-bg-white: #FFFFFF;
+            --color-bg-dark: #24150E; /* Deep shadowed wood */
+            
+            /* Text */
+            --color-text-dark: #2A1C14;
+            --color-text-gray: #5A4A42;
+            --color-text-light: #F9F6F0;
+            
+            /* Typography */
+            --font-display: 'Lora', Georgia, serif;
+            --font-body: 'Montserrat', Arial, sans-serif;
+            
+            /* Shadows & Borders */
+            --shadow-soft: 0 8px 30px rgba(58, 35, 24, 0.08);
+            --shadow-strong: 0 15px 40px rgba(36, 21, 14, 0.2);
+            --shadow-wood: inset 0 0 20px rgba(0,0,0,0.5);
+            --border-radius: 8px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Base & Reset */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--color-text-dark);
+            background-color: var(--color-bg-adobe);
+            /* Subtle Stucco Texture */
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        /* Thematic Wood Patterns (CSS Generated) */
+        .wood-planks-bg {
+            background-color: var(--color-wood-medium);
+            background-image: 
+                linear-gradient(to right, rgba(0,0,0,0.2) 2px, transparent 2px),
+                linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, transparent 10%, transparent 90%, rgba(0,0,0,0.4) 100%);
+            background-size: 120px 100%;
+            box-shadow: var(--shadow-wood);
+            color: var(--color-text-light);
+        }
+
+        .wood-beam {
+            background: linear-gradient(180deg, var(--color-wood-light) 0%, var(--color-wood-medium) 50%, var(--color-wood-dark) 100%);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            border-bottom: 2px solid rgba(0,0,0,0.6);
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-display);
+            color: var(--color-text-dark);
+            line-height: 1.2;
+        }
+
+        /* Decorative Elements */
+        .decor-line {
+            width: 80px;
+            height: 6px;
+            background: linear-gradient(90deg, var(--color-wood-dark), var(--color-wood-medium));
+            margin: 20px 0;
+            border-radius: 3px;
+            position: relative;
+        }
+        
+        .decor-line::after {
+            content: '';
+            position: absolute;
+            top: 2px; left: 0; right: 0; height: 1px;
+            background: rgba(255,255,255,0.2);
+        }
+
+        .decor-line.centered { margin: 20px auto; }
+        
+        .aztec-pattern {
+            width: 100%;
+            height: 12px;
+            background-color: var(--color-wood-dark);
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 12 L10 2 L20 12 L30 2 L40 12' fill='none' stroke='%23D96C06' stroke-width='2'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+        }
+
+        /* Navbar - Wooden Style */
+        .navbar {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition);
+            background-color: transparent;
+        }
+
+        .navbar.scrolled {
+            padding: 10px 0;
+            background-color: var(--color-wood-dark);
+            background-image: linear-gradient(90deg, rgba(0,0,0,0.2) 2px, transparent 2px);
+            background-size: 80px 100%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+            border-bottom: 3px solid var(--color-primary);
+        }
+
+        .navbar.scrolled .nav-link,
+        .navbar.scrolled .navbar-brand {
+            color: var(--color-text-light);
+        }
+        
+        .navbar.scrolled .lang-btn:not(.active) {
+            color: #A99A8E;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-brand {
+            font-family: var(--font-display);
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--color-text-light);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--color-text-light);
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+            letter-spacing: 1px;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0; height: 3px;
+            bottom: 0; left: 50%;
+            background-color: var(--color-secondary);
+            transition: var(--transition);
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+
+        /* Language Switcher */
+        .lang-switch {
+            display: flex;
+            align-items: center;
+            background: rgba(0,0,0,0.4);
+            border-radius: 20px;
+            padding: 3px 5px;
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(5px);
+        }
+
+        .lang-btn {
+            cursor: pointer;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 15px;
+            transition: var(--transition);
+            color: #ccc;
+        }
+
+        .lang-btn.active {
+            background-color: var(--color-primary);
+            color: var(--color-bg-white);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .navbar-toggler {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            background: rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 5px;
+            cursor: pointer;
+            padding: 8px;
+            z-index: 1001;
+        }
+
+        .toggler-icon {
+            width: 26px; height: 2px;
+            background-color: var(--color-bg-white);
+            transition: var(--transition);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 700px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin-top: 0;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(58,35,24,0.7) 0%, rgba(20,10,5,0.85) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            color: var(--color-bg-white);
+            padding: 0 20px;
+            max-width: 900px;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        .hero-logo-container { margin-bottom: 25px; }
+
+        .hero-logo {
+            max-height: 180px;
+            width: auto;
+            margin: 0 auto;
+            filter: drop-shadow(0 5px 15px rgba(0,0,0,0.6));
+        }
+
+        .hero-title {
+            font-size: 68px;
+            font-style: italic;
+            font-weight: 700;
+            margin-bottom: 25px;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+            line-height: 1.1;
+            color: #FDFBF7;
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-body);
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--color-secondary);
+            margin-bottom: 25px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .hero-address {
+            font-size: 16px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.9);
+            margin-top: 35px;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+        }
+
+        /* Sections Global */
+        .section-padding { padding: 100px 0; }
+
+        .section-title {
+            font-size: 46px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--color-wood-dark);
+        }
+
+        .section-subtitle {
+            font-family: var(--font-body);
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--color-primary);
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .text-center { text-align: center; }
+
+        /* About Section */
+        .about-section {
+            background-color: var(--color-bg-adobe);
+            position: relative;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text {
+            background: var(--color-bg-white);
+            padding: 50px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+            border-left: 6px solid var(--color-primary);
+            position: relative;
+        }
+        
+        /* Subtle nail/screw decor for wooden feel on cards */
+        .about-text::before, .about-text::after {
+            content: ''; position: absolute;
+            width: 8px; height: 8px;
+            background: #999;
+            border-radius: 50%;
+            box-shadow: inset 1px 1px 3px rgba(0,0,0,0.5), 1px 1px 1px rgba(255,255,255,0.8);
+            left: 15px;
+        }
+        .about-text::before { top: 15px; }
+        .about-text::after { bottom: 15px; }
+
+        .about-text p {
+            color: var(--color-text-gray);
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .about-images {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            border: 8px solid var(--color-wood-dark); /* Wooden frame effect */
+            transition: var(--transition);
+        }
+
+        .about-image:nth-child(2) {
+            transform: translateY(40px);
+            border-color: var(--color-wood-medium);
+        }
+
+        .about-image:hover {
+            transform: translateY(-5px) scale(1.02);
+            z-index: 10;
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            background-color: var(--color-bg-white);
+            position: relative;
+        }
+        
+        /* Wooden divider top */
+        .gallery-section::before {
+            content: ''; position: absolute;
+            top: 0; left: 0; right: 0; height: 12px;
+            background: var(--color-wood-dark);
+            background-image: url("data:image/svg+xml,%3Csvg width='20' height='12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 12 L10 0 L20 12' fill='%235C3A21'/%3E%3C/svg%3E");
+        }
+
+        #gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 15px;
+            margin-top: 50px;
+        }
+
+        .gallery-img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 4px;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            border: 4px solid var(--color-bg-adobe);
+            cursor: pointer;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            border-color: var(--color-secondary);
+        }
+
+        /* Info Section (The Wooden Sign) */
+        .info-section {
+            background: var(--color-bg-adobe);
+            position: relative;
+            padding-bottom: 120px;
+        }
+
+        .info-box {
+            background-color: var(--color-wood-dark);
+            background-image: linear-gradient(to right, rgba(0,0,0,0.2) 2px, transparent 2px);
+            background-size: 80px 100%;
+            color: var(--color-text-light);
+            padding: 70px 50px;
+            border-radius: 8px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.4), inset 0 0 30px rgba(0,0,0,0.8);
+            position: relative;
+            z-index: 2;
+            border: 2px solid #52311f;
+        }
+        
+        /* Hanging sign chains effect */
+        .info-box::before, .info-box::after {
+            content: ''; position: absolute;
+            top: -40px; width: 12px; height: 50px;
+            background-image: radial-gradient(circle at center, #666 40%, transparent 40%);
+            background-size: 12px 16px;
+        }
+        .info-box::before { left: 50px; }
+        .info-box::after { right: 50px; }
+
+        .info-box .section-title { color: var(--color-text-light); }
+        .info-box .section-subtitle { color: var(--color-secondary); }
+        .info-box .decor-line { background: var(--color-primary); }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .info-icon {
+            width: 56px; height: 56px;
+            background: rgba(255,255,255,0.05);
+            border: 2px solid rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            color: var(--color-secondary);
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+        }
+
+        .info-item h4 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--color-bg-white);
+            font-family: var(--font-display);
+        }
+
+        .info-item p {
+            color: #D3C9C1;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--color-bg-dark);
+            color: #A99A8E;
+            padding: 80px 0 30px;
+            position: relative;
+            border-top: 8px solid var(--color-primary);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-title {
+            font-size: 24px;
+            color: var(--color-bg-white);
+            margin-bottom: 25px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px; left: 0; width: 50px; height: 3px;
+            background: var(--color-secondary);
+        }
+
+        .footer-col p {
+            margin-bottom: 15px;
+            font-size: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+        
+        .footer-col svg { color: var(--color-secondary); }
+
+        #social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px; height: 42px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            color: #A99A8E;
+            transition: var(--transition);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        #social-icons a:hover {
+            background: var(--color-primary);
+            color: var(--color-bg-white) !important;
+            transform: translateY(-4px);
+            border-color: var(--color-primary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 25px;
+            font-size: 13px;
+            color: #7A6A5E;
+        }
+
+        .footer-bottom a {
+            color: var(--color-secondary);
+            font-weight: 600;
+        }
+
+        .footer-bottom a:hover { color: var(--color-bg-white); }
+
+        /* Custom Menutech buttons to match Rustic Theme */
+        menutech-orders::part(button),
+        menutech-reservations::part(button) {
+            border-radius: 4px !important;
+            font-family: var(--font-body) !important;
+            font-weight: 700 !important;
+            letter-spacing: 2px !important;
+            text-transform: uppercase !important;
+            padding: 16px 40px !important;
+            transition: var(--transition) !important;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3) !important;
+            border: 2px solid transparent !important;
+        }
+        
+        menutech-orders::part(button) { background-color: var(--color-primary) !important; }
+        menutech-orders::part(button):hover { 
+            background-color: var(--color-primary-hover) !important; 
+            transform: translateY(-3px) !important;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4) !important;
+        }
+
+        menutech-reservations::part(button) { background-color: var(--color-wood-medium) !important; }
+        menutech-reservations::part(button):hover { 
+            background-color: var(--color-wood-dark) !important; 
+            transform: translateY(-3px) !important;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4) !important;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-grid { grid-template-columns: 1fr; gap: 40px; }
+            .about-images { order: -1; grid-template-columns: 1fr; }
+            .about-image:nth-child(2) { display: none; }
+            .about-image { height: 350px; }
+            .info-box { padding: 50px 30px; margin: 0 15px; }
+            .section-title { font-size: 38px; }
+        }
+
+        @media (max-width: 768px) {
+            .navbar { background-color: var(--color-wood-dark); padding: 10px 0; }
+            .navbar-brand { color: var(--color-text-light); }
+            .navbar-toggler { display: flex; }
+            .nav-menu {
+                position: absolute;
+                top: 100%; left: 0; width: 100%;
+                flex-direction: column;
+                background-color: var(--color-wood-dark);
+                background-image: linear-gradient(90deg, rgba(0,0,0,0.2) 2px, transparent 2px);
+                background-size: 80px 100%;
+                padding: 30px 20px;
+                gap: 20px;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+                transform: translateY(-10px);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+                border-top: 2px solid rgba(255,255,255,0.05);
+            }
+            .nav-menu.active { transform: translateY(0); opacity: 1; visibility: visible; }
+            
+            .lang-switch { margin-top: 10px; background: rgba(0,0,0,0.6); }
+            .hero-title { font-size: 48px; }
+            .info-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-grid { text-align: center; }
+            .footer-title::after { left: 50%; transform: translateX(-50%); }
+            .footer-col p { justify-content: center; }
+            #social-icons { justify-content: center; }
+            #gallery-container { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+            .info-box::before, .info-box::after { display: none; } /* Hide chains on mobile */
+        }
+
+        @media (max-width: 480px) {
+            .hero-title { font-size: 38px; }
+            .section-title { font-size: 32px; }
+            .section-padding { padding: 70px 0; }
+            .about-text { padding: 30px 20px; }
+            .info-box { padding: 40px 20px; }
+            .hero-buttons { flex-direction: column; width: 100%; padding: 0 20px; }
+            menutech-orders::part(button), menutech-reservations::part(button) { width: 100%; }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in-scroll {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        
+        .fade-in-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: var(--color-bg-dark); }
+        ::-webkit-scrollbar-thumb { background: var(--color-wood-light); border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--color-primary); }
+    </style>
+    
+    <script>
+        window.MENU_TECH_STATE = {"lang":"en","showReservations":false,"showAbout":true,"showPromo":false,"showGallery":true,"showCatering":false,"showInfo":true,"showDelivery":false,"cuid":"f1c439c9-27a2-4021-9d02-f3966e3b7c39","ruid":"427742b5-7510-462d-9797-1ccb82cc56d8","title":"La Cabaña Mexican Restaurant #1","logoImg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844177/Dise%C3%B1o_sin_t%C3%ADtulo_1_limo5u.png","heroAddress":"7425 Seneca Rd N, Hornell, NY 14843","heroImg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844356/Dise%C3%B1o_sin_t%C3%ADtulo_kcghrd.jpg","aboutImg1":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844382/1474575_gyb4ia.webp","aboutImg2":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844376/CABA%C3%91A_h2fbrg.webp","promoBg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg","cateringBg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg","deliveryImg":"https://res.cloudinary.com/dzklt0a5u/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg","gallery":["https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844589/476923036_626588763285165_2832875861956562360_n_om0dhz.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844590/476994665_626588753285166_2502982543973172712_n_q0oz0k.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844590/477121146_626588796618495_3896389191685208176_n_onibfl.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844591/476915537_626588819951826_8684043610313955424_n_haljub.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844592/476811846_626588749951833_1366123160210780370_n_pccxvs.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844592/473030289_602615622349146_4555314099396651803_n_d1xz2s.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844593/472784961_602615672349141_5814955689728811897_n_cwjca4.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844594/472726554_602615652349143_2061328042771240952_n_rtjicv.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844594/472712966_602615659015809_4278903103784813902_n_e62vjy.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844595/472623002_602615605682481_6664744987717919721_n_ugfnbc.jpg","https://res.cloudinary.com/dzklt0a5u/image/upload/v1782844596/477298497_627278449882863_919594533165971548_n_ht75hj.jpg"],"contact":{"phone":"607-661-4109","address":"7425 Seneca Rd N, Hornell, NY 14843","hours":"TUE–SAT: 11:00 AM – 9:00 PM SUN: 12:00 PM – 8:00 PM MON: 11:00 AM – 9:00 PM"},"socials":[{"platform":"facebook","url":"https://www.facebook.com/profile.php?id=100078021415734"}],"paragraphs":{"about":"At La Cabaña Mexican Restaurant #1, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.\n\nThe secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.\n\nOur mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust","promo":"","catering":"","delivery":""},"titles":{"about-title":"We are La Cabaña Mexican Restaurant #1","about-subtitle":"About Us","promo1-title":"","promo1-subtitle":"","promo2-title":"","promo2-subtitle":"","promo3-title":"","promo3-subtitle":"","gallery-title":"Delicious Mexican Food","gallery-subtitle":"Love At First Bite","catering-title":"","catering-subtitle":"","delivery-title":"","delivery-subtitle":"","info-title":"Information","info-subtitle":"Visit Us"},"info":{"hours":"TUE–SAT: 11:00 AM – 9:00 PM\nSUN: 12:00 PM – 8:00 PM\nMON: 11:00 AM – 9:00 PM","phone":"607-661-4109","address":"7425 Seneca Rd N, Hornell, NY 14843"}};
+    </script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="navbar-brand" id="nav-brand">La Cabaña</a>
+            <button class="navbar-toggler" id="navbar-toggler" aria-label="Toggle navigation">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active" data-es="Inicio" data-en="Home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about-section" class="nav-link" data-es="Nosotros" data-en="About Us">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery-section" class="nav-link" data-es="Galería" data-en="Gallery">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#info-section" class="nav-link" data-es="Contacto" data-en="Contact">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <div class="lang-switch">
+                        <span id="lang-es" class="lang-btn">ES</span>
+                        <span id="lang-en" class="lang-btn active">EN</span>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_400/v1782844177/Dise%C3%B1o_sin_t%C3%ADtulo_1_limo5u.png" id="hero-logo" alt="La Cabaña Logo" class="hero-logo" width="220" height="220">
+            </div>
+            <h2 class="hero-title" data-es="Auténticos Sabores Rústicos" data-en="Rustic Authentic Flavors">Rustic Authentic Flavors</h2>
+            <div class="decor-line centered"></div>
+            
+            <div class="hero-buttons">
+                <!-- 1. Script Motor Menutech -->
+                <script src="https://www.fbgcdn.com/embedder/js/ewm2.js"></script>
+                <!-- 2. Librería Menutech -->
+                <script src="https://menutech.xyz/menutechUI.min.js"></script>
+
+                <!-- 3. Botones Personalizados -->
+                <menutech-orders id="hero-orders" cuid="f1c439c9-27a2-4021-9d02-f3966e3b7c39" ruid="427742b5-7510-462d-9797-1ccb82cc56d8" background="#B73225" color="#ffffff" data-glf-cuid="f1c439c9-27a2-4021-9d02-f3966e3b7c39" data-glf-ruid="427742b5-7510-462d-9797-1ccb82cc56d8">
+                </menutech-orders>
+
+                <div id="hero-reservations-wrapper" style="display: none;">
+                    <menutech-reservations id="hero-reservations" cuid="f1c439c9-27a2-4021-9d02-f3966e3b7c39" ruid="427742b5-7510-462d-9797-1ccb82cc56d8" background="#5C3A21" color="#ffffff" data-glf-cuid="f1c439c9-27a2-4021-9d02-f3966e3b7c39" data-glf-ruid="427742b5-7510-462d-9797-1ccb82cc56d8" data-glf-reservation="true">
+                    </menutech-reservations>
+                </div>
+
+                <!-- 4. Forzar vinculación -->
+                <script>
+                setTimeout(() => { if(window.glfBindButtons) window.glfBindButtons(); }, 1000);
+                </script>
+            </div>
+            
+            <p class="hero-address" id="hero-address">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-secondary);"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <span>7425 Seneca Rd N, Hornell, NY 14843</span>
+            </p>
+        </div>
+    </header>
+
+    <!-- Aztec/Wooden Separator -->
+    <div class="aztec-pattern"></div>
+
+    <!-- About Us Section -->
+    <section class="about-section section-padding fade-in-scroll" id="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-subtitle" id="about-subtitle" data-es="Nuestra Historia" data-en="About Us">About Us</span>
+                    <h2 class="section-title" id="about-title" data-es="Somos La Cabaña Mexican Restaurant #1" data-en="We are La Cabaña Mexican Restaurant #1">We are La Cabaña Mexican Restaurant #1</h2>
+                    <div class="decor-line"></div>
+                    <p id="about-p1" data-es="En La Cabaña Mexican Restaurant #1, nos enorgullece ofrecer a nuestros clientes una cocina mexicana vibrante y auténtica, elaborada con esmero y una rica tradición culinaria. Cada plato que servimos está lleno de sabores audaces y preparado para brindar una experiencia gastronómica memorable. Estamos seguros de que se irá satisfecho." data-en="At La Cabaña Mexican Restaurant #1, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition. Every dish we serve is full of bold flavors and prepared to deliver a memorable dining experience. We are confident you will leave satisfied.">At La Cabaña Mexican Restaurant #1, we take pride in bringing our guests vibrant and authentic Mexican cuisine, crafted with care and rich culinary tradition.</p>
+                    <p id="about-p2" data-es="El secreto de nuestro éxito es simple: crear comidas excepcionales utilizando ingredientes frescos y de alta calidad que capturan la verdadera esencia de la cocina mexicana en cada bocado." data-en="The secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.">The secret to our success is simple: creating exceptional meals using fresh, high-quality ingredients that capture the true essence of Mexican cooking in every bite.</p>
+                    <p id="about-p3" data-es="Nuestra misión es ayudarle a saborear los momentos que realmente importan. Disfrute de buena comida. Beba una bebida refrescante. Y sobre todo, relájese y siéntase como en casa. Agradecemos sinceramente su continuo apoyo y confianza." data-en="Our mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home. We sincerely appreciate your continued support and trust">Our mission is to help you savor the moments that truly matter. Enjoy great food. Sip on a refreshing drink. And above all, unwind and feel at home.</p>
+                </div>
+                <div class="about-images">
+                    <img id="about-img-1" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_600/v1782844382/1474575_gyb4ia.webp" alt="Authentic Mexican Dish 1" class="about-image" loading="lazy" width="400" height="400">
+                    <img id="about-img-2" src="https://res.cloudinary.com/dzklt0a5u/image/upload/f_auto,q_auto,w_600/v1782844376/CABA%C3%91A_h2fbrg.webp" alt="Authentic Mexican Dish 2" class="about-image" loading="lazy" width="400" height="400">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delicious Mexican Food Section -->
+    <section class="gallery-section section-padding fade-in-scroll" id="gallery-section">
+        <div class="container text-center">
+            <span class="section-subtitle" id="gallery-subtitle" data-es="Amor al Primer Bocado" data-en="Love At First Bite">Love At First Bite</span>
+            <h2 class="section-title" id="gallery-title" data-es="Deliciosa Comida Mexicana" data-en="Delicious Mexican Food">Delicious Mexican Food</h2>
+            <div class="decor-line centered"></div>
+            
+            <div id="gallery-container">
+                <!-- Menutech creacion de gallery dinamicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section (The Wooden Sign) -->
+    <section class="info-section section-padding fade-in-scroll" id="info-section">
+        <div class="container">
+            <div class="info-box">
+                <div class="text-center">
+                    <span class="section-subtitle" id="info-subtitle" data-es="Visítanos" data-en="Visit Us">Visit Us</span>
+                    <h2 class="section-title" id="info-title" data-es="Información" data-en="Information">Information</h2>
+                    <div class="decor-line centered"></div>
+                </div>
+                
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <h4 data-es="Horarios" data-en="Opening Hours">Opening Hours</h4>
+                        <p id="info-hours" data-es="MAR–SÁB: 11:00 AM – 9:00 PM<br>DOM: 12:00 PM – 8:00 PM<br>LUN: 11:00 AM – 9:00 PM" data-en="TUE–SAT: 11:00 AM – 9:00 PM<br>SUN: 12:00 PM – 8:00 PM<br>MON: 11:00 AM – 9:00 PM">TUE–SAT: 11:00 AM – 9:00 PM<br>SUN: 12:00 PM – 8:00 PM<br>MON: 11:00 AM – 9:00 PM</p>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <h4 data-es="Teléfono" data-en="Phone">Phone</h4>
+                        <p id="info-phone">607-661-4109</p>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <h4 data-es="Dirección" data-en="Address">Address</h4>
+                        <p id="info-address">7425 Seneca Rd N, Hornell, NY 14843</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title" data-es="Contáctanos" data-en="Contact Us">Contact Us</h4>
+                    <p>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 3px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span id="footer-address">7425 Seneca Rd N, Hornell, NY 14843</span>
+                    </p>
+                    <p id="footer-phone-container">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 3px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span id="footer-phone" data-es="Teléfono: 607-661-4109" data-en="Phone: 607-661-4109">Phone: 607-661-4109</span>
+                    </p>
+                    <div id="social-icons" style="margin-top: 25px; display: flex; gap: 15px;">
+                        <!-- Social Networks dynamically added here -->
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" data-es="Horarios" data-en="Opening Hours">Opening Hours</h4>
+                    <p id="footer-hours" data-es="MAR–SÁB: 11:00 AM – 9:00 PM<br>DOM: 12:00 PM – 8:00 PM<br>LUN: 11:00 AM – 9:00 PM" data-en="TUE–SAT: 11:00 AM – 9:00 PM<br>SUN: 12:00 PM – 8:00 PM<br>MON: 11:00 AM – 9:00 PM">TUE–SAT: 11:00 AM – 9:00 PM<br>SUN: 12:00 PM – 8:00 PM<br>MON: 11:00 AM – 9:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span id="copyright-text" data-es="&copy; 2026 La Cabaña Mexican Restaurant #1. Todos los derechos reservados." data-en="&copy; 2026 La Cabaña Mexican Restaurant #1. All Rights Reserved.">&copy; 2026 La Cabaña Mexican Restaurant #1. All Rights Reserved.</span> <br> Powered by <a href="https://menutech.xyz/" target="_blank">Menutech</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        /* Menutech Image Optimization Logic */
+        const optimizeCloudinaryUrl = (url, options = {}) => {
+            if (!url || typeof url !== 'string' || !url.includes('res.cloudinary.com')) return url;
+            const [baseUrl, hash] = url.split('#');
+            if (!baseUrl.includes('/upload/')) return url;
+            const parts = baseUrl.split('/upload/');
+            let transformations = ['f_auto', 'q_auto'];
+            if (options.width) transformations.push(`w_${options.width}`);
+            if (options.height) transformations.push(`h_${options.height}`);
+            if (options.crop) transformations.push(`c_${options.crop}`);
+            const transformationString = transformations.join(',');
+            const optimizedUrl = `${parts[0]}/upload/${transformationString}/${parts[1]}`;
+            return hash ? `${optimizedUrl}#${hash}` : optimizedUrl;
+        };
+
+        const SOCIAL_ICONS = {
+            instagram: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>`,
+            facebook: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>`,
+            whatsapp: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.22 8.22 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.44 0-2.85-.38-4.1-1.11l-.29-.17-3.06.81.82-2.98-.19-.3a8.22 8.22 0 0 1-1.26-4.48c0-4.54 3.7-8.23 8.24-8.23m-3.85 3.09c-.21 0-.45.03-.66.24-.21.21-.81.79-.81 1.94s.84 2.25.96 2.41c.12.16 1.63 2.49 3.96 3.5.55.24 1 .38 1.34.49.56.18 1.07.15 1.48.09.45-.06 1.39-.57 1.58-1.12.2-.55.2-1.02.14-1.12-.06-.1-.21-.16-.45-.27-.24-.12-1.39-.69-1.61-.77-.22-.08-.37-.12-.53.12-.16.24-.61.77-.75.93-.14.16-.27.18-.51.06-.24-.12-.99-.36-1.89-1.16-.7-.62-1.17-1.39-1.31-1.63-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.15.16-.25.24-.42.08-.17.04-.32-.02-.45-.06-.13-.53-1.28-.73-1.75-.19-.48-.39-.41-.53-.42l-.44-.01Z"/></svg>`,
+            twitter: `<svg style="width:20px;height:20px;fill:currentColor" viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98-3.56-.18-6.73-1.89-8.84-4.48-.37.63-.58 1.37-.58 2.15 0 1.48.75 2.78 1.89 3.55-.7 0-1.36-.21-1.94-.53v.05c0 2.05 1.45 3.78 3.39 4.17-.36.1-.74.15-1.13.15-.27 0-.54-.03-.8-.08.54 1.68 2.11 2.9 3.97 2.93-1.46 1.14-3.29 1.82-5.3 1.82-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23Z"/></svg>`
+        };
+
+        let currentLang = 'en';
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            
+            // Translate all elements with data-[lang] attributes flawlessly
+            document.querySelectorAll('[data-es]').forEach(el => {
+                if (el.hasAttribute(`data-${lang}`)) {
+                    el.innerHTML = el.getAttribute(`data-${lang}`);
+                }
+            });
+
+            // Update UI language toggler style
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn && enBtn) {
+                if (lang === 'es') {
+                    esBtn.classList.add('active');
+                    enBtn.classList.remove('active');
+                } else {
+                    enBtn.classList.add('active');
+                    esBtn.classList.remove('active');
+                }
+            }
+        }
+
+        function updateUI(data) {
+            if (!data) return;
+
+            // Handle Language Request
+            if (data.lang) {
+                currentLang = data.lang;
+            }
+
+            // Title
+            if (data.title) {
+                const navBrand = document.getElementById('nav-brand');
+                if (navBrand) navBrand.textContent = data.title;
+            }
+
+            // Logo & Favicon
+            if (data.logoImg) {
+                const logo = document.getElementById('hero-logo');
+                const favicon = document.getElementById('favicon');
+                const optimizedLogo = optimizeCloudinaryUrl(data.logoImg, { width: 400 });
+                if (logo) logo.src = optimizedLogo;
+                if (favicon) favicon.href = optimizeCloudinaryUrl(data.logoImg, { width: 250 });
+            }
+
+            // Hero Location Data
+            if (data.heroAddress !== undefined) {
+                const addr = document.getElementById('hero-address');
+                if (addr) addr.querySelector('span').textContent = data.heroAddress;
+            }
+
+            // Section Visibility Management
+            const sections = {
+                'about-section': data.showAbout !== false,
+                'gallery-section': data.showGallery !== false,
+                'info-section': data.showInfo !== false
+            };
+            
+            Object.keys(sections).forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.style.display = sections[id] ? '' : 'none';
+            });
+
+            // Update Web Components
+            const cuid = data.cuid || '';
+            const ruid = data.ruid || '';
+
+            const ordersBtn = document.querySelector('menutech-orders');
+            if (ordersBtn && cuid && ruid) {
+                const newOrdersBtn = document.createElement('menutech-orders');
+                newOrdersBtn.setAttribute('cuid', cuid);
+                newOrdersBtn.setAttribute('ruid', ruid);
+                newOrdersBtn.setAttribute('background', '#B73225');
+                newOrdersBtn.setAttribute('color', '#ffffff');
+                newOrdersBtn.setAttribute('data-glf-cuid', cuid);
+                newOrdersBtn.setAttribute('data-glf-ruid', ruid);
+                ordersBtn.parentNode.replaceChild(newOrdersBtn, ordersBtn);
+            }
+
+            const resWrapper = document.getElementById('hero-reservations-wrapper');
+            if (resWrapper) {
+                resWrapper.style.setProperty('display', (data.showReservations !== false) ? 'inline-block' : 'none', 'important');
+                const resBtn = resWrapper.querySelector('menutech-reservations');
+                if (resBtn && cuid && ruid) {
+                    const newResBtn = document.createElement('menutech-reservations');
+                    newResBtn.setAttribute('cuid', cuid);
+                    newResBtn.setAttribute('ruid', ruid);
+                    newResBtn.setAttribute('background', '#5C3A21');
+                    newResBtn.setAttribute('color', '#ffffff');
+                    newResBtn.setAttribute('data-glf-cuid', cuid);
+                    newResBtn.setAttribute('data-glf-ruid', ruid);
+                    newResBtn.setAttribute('data-glf-reservation', 'true');
+                    resBtn.parentNode.replaceChild(newResBtn, resBtn);
+                }
+            }
+
+            if (window.glfBindButtons) window.glfBindButtons();
+
+            // Hero Background
+            if (data.heroImg) {
+                const heroSection = document.getElementById('hero-section');
+                if (heroSection) heroSection.style.backgroundImage = `url('${optimizeCloudinaryUrl(data.heroImg, { width: 1600 })}')`;
+            }
+
+            // Images
+            if (data.aboutImg1) {
+                const img = document.getElementById('about-img-1');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg1, { width: 600, height: 600, crop: 'fill' });
+            }
+            if (data.aboutImg2) {
+                const img = document.getElementById('about-img-2');
+                if (img) img.src = optimizeCloudinaryUrl(data.aboutImg2, { width: 600, height: 600, crop: 'fill' });
+            }
+
+            // Info Data Sync
+            if (data.info) {
+                const hoursEl = document.getElementById('info-hours');
+                const phoneEl = document.getElementById('info-phone');
+                const addressEl = document.getElementById('info-address');
+
+                if (hoursEl && data.info.hours) {
+                    hoursEl.setAttribute('data-en', data.info.hours.replace(/\n/g, '<br>'));
+                }
+                if (phoneEl) phoneEl.textContent = data.info.phone || '';
+                if (addressEl) addressEl.textContent = data.info.address || '';
+
+                const fHours = document.getElementById('footer-hours');
+                const fPhone = document.getElementById('footer-phone');
+                const fAddress = document.getElementById('footer-address');
+                
+                if (fHours && data.info.hours) {
+                    fHours.setAttribute('data-en', data.info.hours.replace(/\n/g, '<br>'));
+                }
+                if (fPhone && data.info.phone) {
+                    fPhone.setAttribute('data-en', 'Phone: ' + data.info.phone);
+                    fPhone.setAttribute('data-es', 'Teléfono: ' + data.info.phone);
+                }
+                if (fAddress) fAddress.textContent = data.info.address || '';
+            }
+
+            // Social Networks
+            if (data.socials) {
+                const container = document.getElementById('social-icons');
+                if (container) {
+                    container.innerHTML = data.socials.map(s => `
+                        <a href="${s.url}" target="_blank" aria-label="${s.platform}">
+                            ${SOCIAL_ICONS[s.platform] || ''}
+                        </a>
+                    `).join('');
+                }
+            }
+
+            // Dynamic Gallery Grid
+            if (data.gallery) {
+                const container = document.getElementById('gallery-container');
+                if (container) {
+                    container.innerHTML = data.gallery.map(img => `
+                        <img src="${optimizeCloudinaryUrl(img, { width: 600, height: 600, crop: 'fill' })}" class="gallery-img" loading="lazy" width="400" height="400" alt="Mexican Food Dish">
+                    `).join('');
+                }
+            }
+
+            // Dynamic Titles (Write to data-en to preserve functionality while translating)
+            if (data.titles) {
+                Object.keys(data.titles).forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.setAttribute('data-en', data.titles[id]);
+                });
+            }
+
+            // Dynamic Paragraphs (Write to data-en)
+            if (data.paragraphs) {
+                const sectionMap = {
+                    about: ['about-p1', 'about-p2', 'about-p3']
+                };
+
+                Object.keys(sectionMap).forEach(sectionKey => {
+                    if(data.paragraphs[sectionKey]) {
+                        const content = data.paragraphs[sectionKey] || "";
+                        const segments = content.split('\n\n');
+                        const elementIds = sectionMap[sectionKey];
+
+                        if (elementIds) {
+                            elementIds.forEach((id, index) => {
+                                const el = document.getElementById(id);
+                                if (el) {
+                                    const segment = segments[index] || "";
+                                    el.setAttribute('data-en', segment);
+                                    el.style.display = segment.trim() === "" ? "none" : "";
+                                }
+                            });
+                        }
+                    }
+                });
+            }
+
+            // Apply translation immediately after updating data attributes
+            applyLanguage(currentLang);
+        }
+
+        // Live Editor Sync
+        window.addEventListener('message', (event) => {
+            if (event.data.type === 'UPDATE_CONTENT') {
+                updateUI(event.data.data);
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Setup dynamic year for static HTML viewing
+            const copyText = document.getElementById('copyright-text');
+            if (copyText) {
+                const year = new Date().getFullYear();
+                copyText.setAttribute('data-en', `&copy; ${year} La Cabaña Mexican Restaurant #1. All Rights Reserved.`);
+                copyText.setAttribute('data-es', `&copy; ${year} La Cabaña Mexican Restaurant #1. Todos los derechos reservados.`);
+            }
+
+            // Initialize UI from state
+            if (window.MENU_TECH_STATE) {
+                updateUI(window.MENU_TECH_STATE);
+            } else {
+                applyLanguage('en');
+            }
+
+            // Attach language toggle listeners
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn) esBtn.addEventListener('click', () => applyLanguage('es'));
+            if (enBtn) enBtn.addEventListener('click', () => applyLanguage('en'));
+
+            // Click-to-Locate logic for CMS Builder integration
+            document.body.addEventListener('click', (e) => {
+                let target = e.target;
+                while (target && target !== document.body) {
+                    if (target.id && (
+                        target.id === 'nav-brand' || target.id === 'hero-logo' ||
+                        target.id === 'hero-section' || target.id === 'hero-orders' ||
+                        target.id === 'hero-reservations' || target.id === 'hero-address' ||
+                        target.id.startsWith('about-') || target.id === 'gallery-container' ||
+                        target.id === 'info-section' || target.id.startsWith('info-') ||
+                        target.id.startsWith('footer-') || target.id === 'social-icons'
+                    )) {
+                        window.parent.postMessage({ type: 'SCROLL_TO', id: target.id }, '*');
+                        break;
+                    }
+                    target = target.parentElement;
+                }
+            });
+
+            // Intersection Observer for scroll animations
+            const observerOptions = { root: null, rootMargin: '0px', threshold: 0.15 };
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.fade-in-scroll').forEach(section => {
+                observer.observe(section);
+            });
+        });
+
+        // Sticky Navbar Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu Toggler
+        const navbarToggler = document.getElementById('navbar-toggler');
+        const navMenu = document.getElementById('nav-menu');
+
+        navbarToggler.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icons = navbarToggler.querySelectorAll('.toggler-icon');
+            
+            if (navMenu.classList.contains('active')) {
+                icons[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+                icons[1].style.opacity = '0';
+                icons[2].style.transform = 'rotate(-45deg) translate(5px, -5px)';
+            } else {
+                icons.forEach(icon => {
+                    icon.style.transform = 'none';
+                    icon.style.opacity = '1';
+                });
+            }
+        });
+
+        // Close menu on click outside
+        document.addEventListener('click', (e) => {
+            if (!navbarToggler.contains(e.target) && !navMenu.contains(e.target) && navMenu.classList.contains('active')) {
+                navMenu.classList.remove('active');
+                const icons = navbarToggler.querySelectorAll('.toggler-icon');
+                icons.forEach(icon => {
+                    icon.style.transform = 'none';
+                    icon.style.opacity = '1';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
